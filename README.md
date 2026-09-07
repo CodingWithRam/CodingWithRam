@@ -11,6 +11,7 @@
 - HTML
 - CSS
 - JavaScript
+- C/C++
 
 ## Goals
 - Become an AI Engineer
